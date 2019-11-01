@@ -10,6 +10,6 @@ Some [[suggestions|suggestions]] captured from [Discord](https://discord.gg/cxTB
 
 Future player's manual and game references
 * [[Controls|controls]]
-* [[Beastiary|beastiary]]
+* [[Bestiary|bestiary]]
 * [[Items|items]]
 * [[Quick start on how to edit the game and contribute with Godot|godotprimer]]
