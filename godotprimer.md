@@ -16,8 +16,8 @@ First off, you should create an account on GitHub. Although it is optional, it i
 
 You should also install Git on your computer, if it isn't available already (common on Mac and Linux, not so much on Windows). There are a lot of different frontends and user interfaces for Git, but this page will use commands to be entered into your terminal or the Git Bash on Windows. Open the shell right away and tell Git your username and email address:
 
-`git config --global user.name "John Doe"
-git config --global user.email johndoe@example.com`
+`git config --global user.name "John Doe"`<br>
+`git config --global user.email johndoe@example.com`
 
 Once that is done, open the [TetraForce GitHub page](https://github.com/fornclake/TetraForce) and click on "Fork" in the upper right. This will create a copy of the current development status on your own GitHub account.
 
