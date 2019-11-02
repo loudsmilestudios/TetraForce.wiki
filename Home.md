@@ -26,14 +26,14 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 
 **Enemies (equivalents)**
 * [Octorok](https://zelda.gamepedia.com/Octorok#Link.27s_Awakening)
-* Keese
-* Slimes
+* [Keese](https://zelda.gamepedia.com/Keese#Link.27s_Awakening)
+* [Slimes](https://zelda.gamepedia.com/Zol#Characteristics)
 * Chasing enemy
 * Charging enemy
-* Shocky guys
+* [Shocky guys](https://zelda.gamepedia.com/Spark#Characteristics_.26_Weaknesses)
 * Some sort of burny dude
 * Mask dude (but boomerang takes it off)
-* Leever
+* [Leever](https://zelda.gamepedia.com/Leever#Characteristics)
 
 We need documentation on various topics, like
 * coding styles and guidelines
