@@ -37,7 +37,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 
 We need documentation on various topics, like
 * coding styles and guidelines
-* asset directions (pallet, style, sizes...)
+* asset directions (palette, style, sizes...)
 * use of different masks and layers
 Will be moved to subpages once available.
 
