@@ -25,7 +25,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 * Room lighting (like link to the past basement)
 
 **Enemies (equivalents)**
-* Octorok
+* [Octorok](https://zelda.gamepedia.com/Octorok#Link.27s_Awakening)
 * Keese
 * Slimes
 * Chasing enemy
