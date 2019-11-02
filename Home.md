@@ -26,11 +26,18 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 
 **Enemies (equivalents)**
 * [Octorok](https://zelda.gamepedia.com/Octorok#Link.27s_Awakening)
+  * Slowly creeps around in random directions - every so often shoots a projectile in a random direction
 * [Keese](https://zelda.gamepedia.com/Keese#Link.27s_Awakening)
+  * Waits until a player is within striking distance and then flies in a curved arc in the general direction of them
 * [Slimes](https://zelda.gamepedia.com/Zol#Characteristics)
+  * Slime ball that pops out of the ground when player gets near and then slowly moves closer to the player
+  * A variant that splits into two smaller slimes when its health is low
+  * A smaller variant that attaches itself to the player hindering movement but not dealing damage
 * Chasing enemy
+  * When it spots a player it pursues them
 * Charging enemy
 * [Shocky guys](https://zelda.gamepedia.com/Spark#Characteristics_.26_Weaknesses)
+  * Follows edges and is not stopped by running into a player
 * Some sort of burny dude
 * Mask dude (but boomerang takes it off)
 * [Leever](https://zelda.gamepedia.com/Leever#Characteristics)
