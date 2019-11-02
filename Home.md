@@ -33,6 +33,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 * Shocky guys
 * Some sort of burny dude
 * Mask dude (but boomerang takes it off)
+* Leever
 
 We need documentation on various topics, like
 * coding styles and guidelines
