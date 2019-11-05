@@ -40,7 +40,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
   * Follows edges and is not stopped by running into a player
 * Some sort of burny dude
 * Mask dude (but boomerang takes it off)
-* [Leever](https://zelda.gamepedia.com/Leever#Characteristics)
+* [Leever](https://zelda.gamepedia.com/Leever#Characteristics) AKA Wormlin
   * Moves invisibly underground toward a player, when it is near the player it emerges from the ground and continues pursuing the player for a short time before dropping back underground
   * While underground and in transition it does not deal damage and cannot take damage
 
