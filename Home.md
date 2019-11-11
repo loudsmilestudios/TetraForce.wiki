@@ -6,11 +6,11 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 **Major**
 * One dungeon
 * Town
-* Inventory
-* Tiled support
-* Enemy sync
+* ~~Inventory~~ aesthetics not final
+* ~~Tiled support~~ still needs signal support
+* ~~Enemy sync~~
 * Main HUD
-* Chat
+* ~~Chat~~ aesthetic and controls not final
 * Chests
 * Rupees/Shops
 
@@ -22,7 +22,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
 * Falling down holes
 * On/off blocks
 * Torch puzzles
-* Room lighting (like link to the past basement)
+* ~~Room lighting (like link to the past basement)~~
 
 **Enemies (equivalents)**
 * [Octorok](https://zelda.gamepedia.com/Octorok#Link.27s_Awakening)
