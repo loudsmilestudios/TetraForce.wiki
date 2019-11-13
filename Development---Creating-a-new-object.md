@@ -1,6 +1,7 @@
+First off install [Tiled](https://www.mapeditor.org/).
 1. Add a single 16x16 image to tiled/images/objects
 
-2. Open tiled/objects.tsx.
+2. Open tiled/objects.tsx with Tiled
 
 3. Push the + button to add a new object.
 
