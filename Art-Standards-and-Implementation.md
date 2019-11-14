@@ -1,7 +1,7 @@
 ## **TetraForce Color Standard**
 
 ### **Introduction**
-Tetraforce is Highly inspired by Link’s Awakening for the Gameboy / GBC- and so inheritably so, we are looking to achieve simplistic sprites that are akin to this style. 
+Tetraforce is Highly inspired by Link’s Awakening for the Gameboy / GBC- and so inheritently so, we are looking to achieve simplistic sprites that are akin to this style. 
 
 Color is a more unique aspect for this project, as we are not confined to the limitations presented in the Gameboy Color- and as such, we won’t force that limitation upon ourselves. Gameboy Color was able to pull up to 56 total colors per game and load a small amount of those per screen. (from what little research I did, I could not find a better explanation, if someone has more info on that, I’m highly interested!)
 With that all being said, Link’s Awakening, being originally on the Gameboy, even with the DX remake, was only capable of 12 colors total.
