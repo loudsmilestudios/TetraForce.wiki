@@ -11,5 +11,5 @@ First off install [Tiled](https://www.mapeditor.org/).
 
 6. If there are extra required variables to be passed through, you can also add them there. (make sure that your script has "tool" at the top)
 
-For ad-hoc testing without setting up the whole object in tiled you can do the following:
+For ad-hoc testing without setting up the whole object in tiled you can do the following:   
 Add a new point object (hotkey is i), place it down wherever you want the enemy, and give it a custom property called path set to the path to the scene ("res://tiles/chest.tscn")
