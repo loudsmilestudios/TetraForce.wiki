@@ -13,3 +13,4 @@ First off install [Tiled](https://www.mapeditor.org/).
 
 For ad-hoc testing without setting up the whole object in tiled you can do the following:   
 Add a new point object (hotkey is i), place it down wherever you want the enemy, and give it a custom property called path set to the path to the scene ("res://tiles/chest.tscn")
+![](https://cdn.discordapp.com/attachments/637829961197027339/644024622127513628/unknown.png)
