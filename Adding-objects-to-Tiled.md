@@ -29,6 +29,9 @@ Under the layers you should see some tileset options. Click through until you fi
 You should see your new object here!
 ![](https://i.imgur.com/t6XDaq3.png)
 
+If you havent already, make sure you are snapping your objects to the grid with these settings.
+![](https://i.imgur.com/KHPrn9Y.png)
+
 All thats left is to press T or click the insert tile button on the task bar.
 It should let you place your object on the map now.
 ![](https://i.imgur.com/V6ECa7k.png)
