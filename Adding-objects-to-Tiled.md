@@ -1,11 +1,15 @@
 If you don't have much experience with Tiled or this type of editor, things may seem a little overwhelming and confusing at first. This will be a step by step guide to add your new object or enemy to Tiled after you have the scene made in Godot.
 
+## Loading the files
+
 First you want to load up the map (Will be using maps/overworld.tmx for this tutorial)
 <details>
  <summary>Now locate the objects file inside the tiled folder</summary>
 
  ![](https://i.imgur.com/8ssSeIy.png)
 </details>
+
+## Creating a new object
 
 <details>
  <summary>Add a new tile to the objects list</summary>
@@ -20,6 +24,8 @@ Note: This has **NOTHING** to do with your final object. It is used in Tiled as 
 
 ![](https://i.imgur.com/VgjhhzK.png)
 </details>
+
+## Linking it to the Godot scene
 
 Okay, now that your object is in the editor, we need to add a new property to tell the game where the scene is located.
 Select your object and add a property
@@ -42,6 +48,8 @@ Every object has this, its how the import script knows where to find your object
 
 ![](https://i.imgur.com/59Mo3Jz.png)
 </details>
+
+## Placing object on the map
 
 <details>
  <summary>Now, go back to the overworld.tmx tab and select the objects layer.</summary>
