@@ -1,0 +1,38 @@
+If you don't have much experience with Tiled or this type of editor, things may seem a little overwhelming and confusing at first. This will be a step by step guide to add your new object or enemy to Tiled after you have the scene made in Godot.
+
+First you want to load up the map (Will be using maps/overworld.tmx for this tutorial)
+Next, locate the objects file inside the tiled folder:
+![](https://i.imgur.com/8ssSeIy.png)
+
+After this is loaded up you will want to Add a new tile to the objects list.
+![](https://i.imgur.com/KjQ4ddi.png)
+
+It will ask you for an image to use. This will be a 16x16 icon you need to make of your object and store it in tiled/images/objects
+Note: This has **NOTHING** to do with your final object. It is used in Tiled as a representation of your object on the map.
+![](https://i.imgur.com/VgjhhzK.png)
+
+Okay, now that your object is in the editor, we need to add a new property to tell the game where the scene is located.
+Select your object and add a property (On the bottom left corner of the editor for me)
+
+![](https://i.imgur.com/8tS1aVp.png)
+
+We need this to be a string named path. Every object has this, its how the import script knows where to find your object.
+![](https://i.imgur.com/D10NkxK.png)
+
+This object has a couple other parameters, but you should end up with something like this.
+![](https://i.imgur.com/59Mo3Jz.png)
+
+Now, go back to the overworld.tmx tab and select the objects layer.
+![](https://i.imgur.com/50HetWE.png)
+
+Under the layers you should see some tileset options. Click through until you find objects.
+You should see your new object here!
+![](https://i.imgur.com/t6XDaq3.png)
+
+All thats left is to press T or click the insert tile button on the task bar.
+It should let you place your object on the map now.
+![](https://i.imgur.com/V6ECa7k.png)
+
+After you place your object you can save the map and return to godot. It should automatically import everything you just did in tiled. Playing the game will reflect these changes.
+
+Have fun!
