@@ -45,7 +45,7 @@ Here is a basic to-do list of things we want to implement for the first demo of 
   * While underground and in transition it does not deal damage and cannot take damage
 
 We need documentation on various topics, like
-* coding styles and guidelines
+* [[Style Guide]]
 * asset directions (palette, style, sizes...)
 * use of different masks and layers
 Will be moved to subpages once available.
