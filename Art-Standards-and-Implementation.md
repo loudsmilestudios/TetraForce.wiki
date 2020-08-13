@@ -17,7 +17,7 @@ If you are working on code and require an asset, please send requests through th
 If you are creating and submitting your own assets for the game, please see some of the rules of thumb to follow below before submitting anything to ensure you make at easy as possible to get your asset approved. Upload samples / sheets to #assets and shout out to @Elginive with details attached for review. If any changes are required, everything will be discussed within that channel. Once all changes have been finalized, your asset will move over to #approved-assets for implementation and easy access.
 
 ### **Entity Standards**
-One limitation that will be adhered to is the use of only three colors on all entities, such as enemies, players and NPCS. This includes the black (Which is present on all sprites) – the Off White, which is present on most sprites but optional. And the third choice of any color. Such examples can be seen below. Most entities fit in a 16x16 standard.
+One limitation that will be adhered to is the use of only three colors on all entities, such as enemies, players and NPCS. This includes the black (Which is present on all sprites) – the Off White, which is present on most sprites but optional. And the third choice of any color. Such examples can be seen below. Most objects (enemies, pickups, tiles, etc) should be 16x16 dimensions. Exceptions include bosses and significant points of interest.
 
 ![](https://sprites.retro-dragon.com/wp-content/uploads/2019/11/SpriteSamples.png)
 
