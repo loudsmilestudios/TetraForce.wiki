@@ -1,5 +1,5 @@
 # Tiled Support
-TetraForce heavily uses Tiled for creating it's world maps and it may be a little difficult to get started with it if you have never done so. Here are some instructions on how to get started with the Tiled Map Editor
+TetraForce heavily uses Tiled for creating it's world maps and it may be a little difficult to get started with it if you have never done so. Here are some instructions on how to get started with the Tiled Map Editor. We use the [vnen.tiled.editor plugin](https://github.com/vnen/godot-tiled-importer) for importing.
 
 ## Setup
 All about how to set up tiled, if you know how to create a map and create layers for objects and tiles, feel free to skip
