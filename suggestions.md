@@ -19,6 +19,17 @@ Upgrade to Roc's feather. Let's the player jump and soar greater distance and hi
 ### Fire fairy
 To be kept in a bottle and released in dark rooms. Buzzes off into the direction you are attacking with your A button, providing a small light to scout ahead. Travels in straight lines until a barrier is encountered. Has to be bottled up again before you leave the room or it is gone. Can be bottled by other players? There should be at least one (lava) "pond" of fire fairies that players can go to catch a new one in an empty bottle.
 
+### Lucky Loot
+A big, rare, rainbow colored Tetran. Has to be damaged to pop open like a pinata. Can contain a single valuable item (like a high value Tetran or a potion) or explode into a bunch of low value items (small value Tetrans, a bunch of ammo, heart refills). It is a filler item, that is more interesting to receive than just another usual Tetran or an item like the single arrow in ALTTP.
+
+### Fortune Cookies
+Might refill the looter's health. The main part of this loot is the message contained within, as this could have several uses:
+* general hint about the game
+* a solution to a (randomized?) puzzle: "Pull the left lever first, then the right one and the middle one last"
+* several cookies throughout the world could be required to assemble a code to a lock for an optional dungeon ("The first number is 3", or "The second symbol is the aardvark")
+* in randomized games, they could hint about the vague location of progression items
+* just something funny, like a joke or just a message trolling the player ("I've slain countless monsters and all I got was this cookie")
+
 ## Gameplay
 
 ### Player interaction in co-op games
@@ -36,9 +47,12 @@ For single player, those candles or torches would be lit forever, but in multipl
 
 #### Electric Beamos
 A stationary rotating eye with laser beams enemy/trap, that only works when powered up. Might float when powered and collapse to the ground without power? Can be used as a defense that has to be disabled, or to spice up a room when it sits on a wire you need to power up to advance to the next room.
+
 #### Guards and alerters
 Soldiers holding a position or patrolling a fixed route, will chase a player that walks into sight and have them re-spawn at the entrance and walk back to its guard position afterwards (if there is a player in the room). Alerters are targets a player can activate with bombs or bomb arrows to lure guards from their posts and sneak through unnoticed.
 
+#### Clockwork beasts
+A special enemy, that spawns based on the overall kill counter, say after killing 50 normal enemies. Killing a clockwork beast grants a timed powerup, like slow heart refills, double damage or unlimited ammo for a certain duration. Clockwork beasts are slow moving and don't aggro the player. There should be either a single type of clockwork beasts with a random effect, or differently colored variations of clockwork beasts that grant a distinct effect (green beasts will provide the heart refills, red ones the double damage, blue ones unlimited ammo). Maybe have the clockwork beast cycle through the colors and challenge the player to kill them at the color the player wishes to get the buff from.
 
 ### Name tags
 How should player names be displayed? Have the player toggle name tags in the game options with additional opacity and delay modifiers? Have a special key/button bind? Show labels once a player enters your camery view? Show tags after viewing a multiplayer overview screen (tab screen in shooters)?
