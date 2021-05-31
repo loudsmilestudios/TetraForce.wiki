@@ -3,7 +3,7 @@
 See documentation on:
 * [[Style Guide]]
 * [[Art Standards and Implementation|Art Standards and Implementation]]
-* use of different masks and layers
+* [[Adding Objects to Tiled|Adding Objects to Tiled]]
 
 Please open future suggestions as [feature requests](https://github.com/loudsmilestudios/TetraForce/issues/new/choose)
 
