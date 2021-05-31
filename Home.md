@@ -2,7 +2,7 @@
 
 See documentation on:
 * [[Style Guide]]
-* asset directions (palette, style, sizes...)
+* [[Art Standards and Implementation|Art Standards and Implementation]]
 * use of different masks and layers
 
 Please open future suggestions as [feature requests](https://github.com/loudsmilestudios/TetraForce/issues/new/choose)
