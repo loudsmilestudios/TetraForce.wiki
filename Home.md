@@ -4,7 +4,7 @@ See documentation on:
 * [[Style Guide]]
 * [[Art Standards and Implementation|Art Standards and Implementation]]
 * [[Adding Objects to Tiled|Adding Objects to Tiled]]
-* [[Quick start on how to edit the game and contribute with Godot|godotprimer]]
+* [[Quick start on how to edit the game and contribute with Godot|Godot-Primer]]
 
 Game references:
 * [[Controls|controls]]
