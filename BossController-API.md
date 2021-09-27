@@ -1,6 +1,8 @@
 
 # BossController
 
+![BossController](https://user-images.githubusercontent.com/21203171/134858365-3f192eca-062c-4a51-80db-8c25d38e70f5.png)
+
 ## Export Properties
 
 |Property|Type|Description|
