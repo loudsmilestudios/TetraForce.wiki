@@ -35,3 +35,5 @@
 |`get_difficulty_scale() -> int`|Returns a int of the current difficulty|
 |`boss_bar_set_max_hp(max_hp)`|Sets the max_hp value on the boss bar|
 |`boss_bar_set_current_hp(current_hp)`|Sets the current_hp value on the boss bar|
+|`boss_bar_show()`|Makes the boss bar visible|
+|`boss_bar_hide()`|Makes the boss bar no longer visible|
